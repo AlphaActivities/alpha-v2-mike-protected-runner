@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+*.png
+*.jpg
+*.webp
+*.log
+private/
+quarantine/
+receipts/
